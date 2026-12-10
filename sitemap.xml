@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://pangeastudio.it/</loc><image:image><image:loc>https://pangeastudio.it/portfolio/brochure-steel-acciai-pangea-studio.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/portfolio/sito-web-frutta-secca-distribuzione-pangea-studio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/siti-web/</loc><image:image><image:loc>https://pangeastudio.it/portfolio/brochure-steel-acciai-pangea-studio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/siti-web-cantine/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-bottiglia-in-astuccio-ballabio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/siti-web-ristoranti/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-brasato-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/seo/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-dettaglio-marchio-ballabio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/social-media/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-crocchette-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/fotografia/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-brasato-a-tavola-con-etika.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-vino-packaging-ballabio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/fotografia-vino/</loc><image:image><image:loc>https://pangeastudio.it/photography/ballabio/packaging.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-dettaglio-marchio-ballabio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/fotografia-food-etika/</loc><image:image><image:loc>https://pangeastudio.it/photography/etika/brasato.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-cannoncini-a-tavola-con-etika.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-crocchette-a-tavola-con-etika.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-medaglioni-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/fotografia-prodotti/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-dettaglio-marchio-ballabio.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-brasato-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/portfolio/frutta-secca-distribuzione/</loc><image:image><image:loc>https://pangeastudio.it/portfolio/web-frutta-secca.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/portfolio/insegne-in-legno/</loc></url>
-<url><loc>https://pangeastudio.it/portfolio/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-vino-astuccio-aperto-ballabio.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/portfolio/brochure-steel-acciai-pangea-studio.webp</image:loc></image:image><image:image><image:loc>https://pangeastudio.it/portfolio/sito-web-frutta-secca-distribuzione-pangea-studio.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/metodo/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-cannoncini-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/contatti/</loc><image:image><image:loc>https://pangeastudio.it/photography/fotografia-food-medaglioni-a-tavola-con-etika.webp</image:loc></image:image></url>
-<url><loc>https://pangeastudio.it/privacy-policy/</loc><image:image><image:loc>https://pangeastudio.it/portfolio/sito-web-frutta-secca-distribuzione-pangea-studio.webp</image:loc></image:image></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://pangeastudio.it/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/consulenza-seo-pavia/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/contatti/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/fotografia/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/fotografia-food/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/fotografia-food-etika/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/fotografia-prodotti/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/fotografia-vino/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/grafica-brochure/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/metodo/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/portfolio/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/portfolio/frutta-secca-distribuzione/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/portfolio/insegne-in-legno/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/privacy-policy/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/seo/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/seo-falegnami-artigiani/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/siti-web/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/siti-web-cantine/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/siti-web-ristoranti/</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://pangeastudio.it/social-media/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>

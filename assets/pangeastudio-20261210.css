@@ -167,3 +167,17 @@ footer .legal{margin-top:32px;padding-top:16px;border-top:1px solid color-mix(in
 footer li a{display:inline-block;padding:4px 0}
 .wa{position:fixed;right:16px;bottom:16px;z-index:6;background:#15693a;color:#fff;border-radius:4px;padding:11px 15px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);font-size:14.5px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* 2026-12-10: striscia dati, ritmo piu' adulto */
+.strip{background:var(--bg);border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.strip li{padding:22px 20px 22px 0;border-right:1px solid var(--line)}
+.strip li:last-child{border-right:0}
+.strip b{display:block;font:700 22px/1.15 var(--fh);color:var(--head);margin-bottom:4px}
+.strip span{font-size:14.5px;color:var(--mute);line-height:1.4;display:block}
+@media(max-width:700px){.strip li{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}.strip li:last-child{border-bottom:0}}
+.lead2{margin-bottom:1.2em}
+.band .grid{margin-top:8px}
+.works .ph img{object-position:top center}
+.card ul.list{margin:.4em 0 0}
+.note{margin-top:1em}
+.works{align-items:start}
