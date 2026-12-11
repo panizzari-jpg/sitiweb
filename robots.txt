@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pangeastudio.it/sitemap.xml
+Sitemap: https://pangeastudio.it/sitemap-images.xml
